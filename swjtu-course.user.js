@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         扬华学堂 · 课程评教助手
 // @namespace    local.swjtu.course
-// @version      2.1.2
+// @version      2.2.0
 // @author       DSN KG (GitHub: DSN90 / Gitee: dsn-kg)
 // @homepageURL  https://github.com/DSN90/swjtu-auto-pk
 // @source       https://gitee.com/dsn-kg/swjtu-auto-pk
@@ -154,7 +154,7 @@
       @media(max-height:510px){main{max-height:calc(100vh - 65px)}}@media(max-width:290px){.pair{grid-template-columns:1fr}#workers{width:68%}.version{display:none}}
     </style><section aria-label="课程评教助手"><header title="拖动标题栏可移动面板">
       <svg class="logo" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7M7 9l3 3 8-9"/></svg>
-      <b><span>课程</span>评教助手</b><span class="version">v2.1.2</span><button id="fold" title="收起" aria-expanded="true" aria-label="收起">−</button><button id="close" title="停止并关闭" aria-label="停止并关闭">×</button>
+      <b><span>课程</span>评教助手</b><span class="version">v2.2.0</span><button id="fold" title="收起" aria-expanded="true" aria-label="收起">−</button><button id="close" title="停止并关闭" aria-label="停止并关闭">×</button>
     </header><main>
     <div id="state"></div><div id="note" role="status"></div>
     <div id="settings"><div class="pair"><label>选择题<select id="pick">${[...letters].map(l=>`<option value="${l}">全部选 ${l}</option>`).join('')}<option value="">逐题自选</option></select></label>
