@@ -1,6 +1,6 @@
 # 西南交通大学 · 扬华学堂课程评教助手
 
-**作者：DSN KG**　·　[GitHub：DSN90](https://github.com/DSN90/swjtu-auto-pk)　·　[Gitee：dsn-kg](https://gitee.com/dsn-kg/swjtu-auto-pk)　·　版本 `2.2.0`
+**作者：DSN KG**　·　[GitHub：DSN90](https://github.com/DSN90/swjtu-auto-pk)　　版本 `2.2.0`
 
 这是一个用于西南交通大学扬华学堂的非官方浏览器工具。你可以只填一份课程问卷，也可以先核对待评名单，再按课程分别打开工作页。助手从当前页面识别课程，无需在脚本里填写学号、课程编号或学期。
 
